@@ -1,0 +1,14 @@
+{
+  "name": "taozimomo-site",
+  "private": true,
+  "description": "MOMO株式会社 official website (www.taozimomo.com)",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/render.mjs && tailwindcss -i src/input.css -o dist/assets/styles.css --minify",
+    "preview": "npm run build && python3 -m http.server 4173 -d dist"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.17",
+    "tailwindcss": "^4.1.17"
+  }
+}

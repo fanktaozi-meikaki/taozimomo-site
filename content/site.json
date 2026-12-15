@@ -1,0 +1,195 @@
+{
+  "_说明": "本文件是网页上全部可见文字。改电话、邮箱、地址时，用编辑器搜索旧内容并全部替换（同一信息会出现在多处）。图片路径相对于网站根目录。改完推送到 main 即会发布。版式在 scripts/render.mjs。",
+  "meta": {
+    "title": "MOMO株式会社 | 日本ブランドの中国市場進出支援・プロモーション",
+    "description": "MOMO株式会社は、日本ブランドの中国市場における販路拡大およびブランド認知度の向上を支援する、専門的なプロモーション・流通パートナーです。KOL・インフルエンサーを活用したライブコマースやSNS運用を通じ、売上の最大化を実現します。"
+  },
+  "company": {
+    "name": "MOMO株式会社",
+    "mark": "M",
+    "email": "contact@momo-corp.jp",
+    "phone": "03-6821-9326",
+    "postalCode": "〒166-0003",
+    "address": "東京都杉並区高円寺南1-11-9 コーシンコーポ502号室",
+    "registrationNumber": "T7011601026459",
+    "copyright": "© 2026 MOMO株式会社 All Rights Reserved."
+  },
+  "nav": [
+    { "label": "会社概要", "href": "#about" },
+    { "label": "業務内容", "href": "#services" },
+    { "label": "実績", "href": "#achievements" },
+    { "label": "お問い合わせ", "href": "#contact", "button": true }
+  ],
+  "hero": {
+    "image": "images/ceremony-large.jpg",
+    "imageAlt": "MOMO Ceremony",
+    "titleLead": "日本ブランドの",
+    "titleHighlight": "中国市場進出",
+    "titleRest": "を加速させる",
+    "body": "MOMO株式会社は、プロモーションと流通の専門パートナーとして、 ブランド認知度の向上と販路拡大をトータルでサポートします。",
+    "primary": { "label": "業務内容を見る", "href": "#services" },
+    "secondary": { "label": "会社概要", "href": "#about" }
+  },
+  "mission": {
+    "eyebrow": "OUR MISSION",
+    "titleLead": "中国市場の強力なネットワークで",
+    "titleHighlight": "売上の最大化",
+    "titleRest": "を実現",
+    "lines": [
+      "当社は、日本ブランドの中国市場における販路拡大およびブランド認知度の向上を支援する、専門的なプロモーション・流通パートナーです。",
+      "中国国内に強力なインフルエンサー（KOL）リソースを保有しており、ライブコマースやSNSを通じて、ターゲット層へダイレクトに商品の魅力を伝えます。"
+    ]
+  },
+  "services": {
+    "id": "services",
+    "title": "業務内容",
+    "subtitle": "プロモーションから流通まで、一気通貫のサポート体制",
+    "items": [
+      {
+        "icon": "globe",
+        "title": "市場進出支援",
+        "body": "日本の健康食品、日用品メーカー様および総代理店様との直接提携を推進。中国市場へのスムーズなエントリーをサポートします。",
+        "points": ["戦略立案", "販路開拓", "ブランド管理"]
+      },
+      {
+        "icon": "users",
+        "title": "KOL/SNSマーケティング",
+        "body": "中国国内に強力なインフルエンサーネットワークを保有。WeChat、RED（小紅書）、Douyinなどの主要SNSで展開。",
+        "points": ["インフルエンサー選定", "SNS運用代行", "コンテンツ制作"]
+      },
+      {
+        "icon": "trending",
+        "title": "ライブコマース",
+        "body": "ライブ配信を通じて、ターゲット層へダイレクトに商品の魅力を伝え、その場で購買へ繋げる売上最大化ソリューション。",
+        "points": ["スタジオ提供", "配信企画・実施", "顧客対応"]
+      }
+    ]
+  },
+  "stats": [
+    { "value": "300", "suffix": "+", "label": "KOL・インフルエンサー" },
+    { "value": "50", "suffix": "+", "label": "取り扱いブランド" },
+    { "value": "1億", "suffix": "+", "label": "リーチ可能フォロワー数" },
+    { "value": "5", "suffix": "年", "label": "中国市場での実績" }
+  ],
+  "partnership": {
+    "eyebrow": "PARTNERSHIP",
+    "title": "提携のご提案",
+    "intro": "当社は以下の条件でご提携いただけるメーカー様・代理店様を積極的に募集しております。",
+    "cards": [
+      {
+        "number": "1",
+        "title": "対象カテゴリー",
+        "items": [
+          "健康食品・サプリメント（コラーゲン、DHA等）",
+          "美容・スキンケア製品",
+          "日用品・生活雑貨",
+          "食品・飲料"
+        ]
+      },
+      {
+        "number": "2",
+        "title": "ご提供サービス内容",
+        "items": [
+          "KOL・インフルエンサーによるライブ配信販売",
+          "WeChat / RED（小紅書）/ Douyin でのSNSプロモーション",
+          "中国向け商品ページ制作・翻訳サポート",
+          "物流・通関・アフターサービス対応"
+        ]
+      },
+      {
+        "number": "3",
+        "title": "販売実績ブランド（一部）",
+        "items": [
+          "FANCL（ファンケル）",
+          "DHC Japan",
+          "Suntory（サントリー）系健康食品",
+          "その他 日本国内メーカー各社"
+        ]
+      },
+      {
+        "number": "4",
+        "title": "ご連絡先・お問い合わせ",
+        "body": "提携に関するご相談はお気軽にメールまたはLINEにてお問い合わせください。",
+        "button": { "label": "今すぐ相談する", "href": "#contact" }
+      }
+    ]
+  },
+  "achievements": {
+    "id": "achievements",
+    "title": "活動実績",
+    "subtitle": "日中をつなぐ様々なプロジェクトを展開しています",
+    "items": [
+      {
+        "type": "image",
+        "src": "images/ceremony-banner.jpg",
+        "alt": "Activity",
+        "caption": "2026年 年会盛典"
+      },
+      {
+        "type": "image",
+        "src": "images/live-stream.jpg",
+        "alt": "Live Streaming",
+        "caption": "ライブコマーススタジオ"
+      },
+      {
+        "type": "image",
+        "src": "images/ceremony-group.jpg",
+        "alt": "Team",
+        "caption": "グローバルチーム"
+      },
+      {
+        "type": "feature",
+        "src": "images/team.jpg",
+        "alt": "Corporate",
+        "title": "強力なインフルエンサーネットワーク",
+        "caption": "日中両国でのビジネス拡大を支えるプロフェッショナル集団"
+      },
+      {
+        "type": "note",
+        "title": "安定した販売実績",
+        "body": "現在、多数のブランドにおいて安定した販売実績を築いております。日本品質を中国の消費者へ届ける架け橋となります。"
+      }
+    ]
+  },
+  "about": {
+    "id": "about",
+    "title": "会社概要",
+    "image": "images/ceremony-large.jpg",
+    "imageAlt": "Corporate Office",
+    "rows": [
+      { "label": "会社名", "value": "MOMO株式会社" },
+      { "label": "所在地", "value": "〒166-0003 東京都杉並区高円寺南1-11-9 コーシンコーポ502号室", "small": true },
+      { "label": "Tel", "value": "03-6821-9326" },
+      { "label": "登録番号", "value": "T7011601026459" },
+      { "label": "主な事業内容", "value": "中国市場向けプロモーション、ライブコマース、流通支援", "small": true, "balance": true },
+      { "label": "提携実績", "value": "日本国内健康食品・日用品メーカー各社" },
+      { "label": "関連会社", "value": "山东柒楼传媒文化有限公司" }
+    ]
+  },
+  "contact": {
+    "id": "contact",
+    "title": "中国市場への挑戦を、共に。",
+    "lines": [
+      "ブランド提携や進出支援に関するご相談は、",
+      "お気軽にお問い合わせください。"
+    ],
+    "emailLabel": "メールで相談",
+    "phoneLabel": "Tel: 03-6821-9326"
+  },
+  "footer": {
+    "blurb": "中国市場への進出をトータルでサポートする、プロモーションと流通の専門パートナー。",
+    "contactTitle": "Contact",
+    "addressLines": [
+      "〒166-0003",
+      "東京都杉並区高円寺南1-11-9 コーシンコーポ502号室",
+      "Tel: 03-6821-9326"
+    ],
+    "linksTitle": "Links",
+    "links": [
+      { "label": "会社概要", "href": "#about" },
+      { "label": "業務内容", "href": "#services" },
+      { "label": "お問い合わせ", "href": "#contact" }
+    ],
+    "registration": "登録番号: T7011601026459"
+  }
+}
